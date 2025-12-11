@@ -1,0 +1,97 @@
+/* Body and background */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(-45deg, #74ebd5, #ACB6E5, #FF9A9E, #FAD0C4);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes gradientBG {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
+}
+
+/* Container styling */
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Candidate cards */
+.card {
+    display: inline-block;
+    width: 45%;
+    background: #fff;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card input[type="radio"] {
+    display: none;
+}
+
+.card label {
+    display: block;
+    font-size: 18px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+    border-radius: 5px;
+}
+
+.card input[type="radio"]:checked + label {
+    background: #74ebd5;
+    color: #fff;
+}
+
+/* Buttons */
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    font-size: 16px;
+    background: #ACB6E5;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #74ebd5;
+}
+
+/* Links */
+a {
+    color: #333;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+a:hover {
+    color: #74ebd5;
+}
